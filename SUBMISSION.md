@@ -3,7 +3,7 @@
 **Candidate Name:** Vinayaka Sai Bommali
 **Institution & Roll Identifier:** VIT-AP | 23BCE20143
 **GitHub Repository Link:** https://github.com/VinayakaSai15/yubi-challenge-2
-**Target Commit Hash:** [SHA]
+**Target Commit Hash:** 35e3b20a6734a250a0fae8610cb7229a950a10c5
 
 ## 1. Problem Definition
 Rarely traded bonds have no reliable market price. The system must output a point valuation plus an interval with a distribution-free guarantee P(price ∈ [L,U]) ≥ 1−α, widen with staleness and illiquidity, stay valid under regime change, and abstain when uncertainty is too large.
